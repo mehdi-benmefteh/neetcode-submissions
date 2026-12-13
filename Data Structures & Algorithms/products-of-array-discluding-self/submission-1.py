@@ -1,0 +1,11 @@
+import math
+class Solution:
+    def productExceptSelf(self, nums: List[int]) -> List[int]:
+        res=[]
+        for i in range (len(nums)):
+            pop= nums.pop(i)
+            prod=math.prod(nums)
+            res.append(prod)
+            nums.insert(i,pop)
+        return res
+        
